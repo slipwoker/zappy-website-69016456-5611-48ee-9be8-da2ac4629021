@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://movie-il-69016456.zappy5.app/sitemap.xml

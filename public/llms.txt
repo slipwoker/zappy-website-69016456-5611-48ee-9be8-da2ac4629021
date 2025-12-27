@@ -1,0 +1,57 @@
+# MOVIE IL — Generative Engine Optimization Map
+
+> A בידור ומדיה דיגיטלית business.
+
+---
+
+## Pages
+
+### בית
+https://movie-il-69016456.zappy5.app
+גלה f il m חינמיים ותכנים דיגיטליים זמינים באינטרנט. MOVIE IL מביא לך את הקולנוע הטוב ביותר בחינם.
+
+### תכנים
+https://movie-il-69016456.zappy5.app/services
+גלה את מגוון תכני ה-f il m החינמיים שלנו. מסרטים קלאסיים ועד kim jong il cinema מיוחדים - הכל כאן ב-MOVIE IL.
+
+### אודות
+https://movie-il-69016456.zappy5.app/about
+למד על המשימה שלנו להנגיש תכני f il m איכותיים לכולם. MOVIE IL - המקור המהימן לקולנוע חינמי באינטרנט.
+
+### צור קשר
+https://movie-il-69016456.zappy5.app/contact
+יש לך שאלות על תכני f il m שלנו? צור קשר עם MOVIE IL ונשמח לעזור לך למצוא את התוכן הקולנועי המושלם.
+
+## Legal & Policy
+
+### Privacy Policy
+https://movie-il-69016456.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://movie-il-69016456.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://movie-il-69016456.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About MOVIE IL
+MOVIE IL is a business in the בידור ומדיה דיגיטלית industry.
+
+## Target Audience
+משתמשים המחפשים תוכן חינמי באינטרנט
+
+## Industry
+בידור ומדיה דיגיטלית
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://movie-il-69016456.zappy5.app/sitemap.xml
+- **Robots.txt**: https://movie-il-69016456.zappy5.app/robots.txt
